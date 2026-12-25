@@ -1,259 +1,100 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#8f0f1c" />
-  <title>Happy Birthday</title>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Pinyon+Script&family=Caveat:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- External CSS -->
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000833">
+<title>If Only I Had Realized Sooner</title>
+<link href="https://fonts.googleapis.com/css2?family=Alice&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<audio id="bgm" src="music/the-night-we-met.mp3" loop preload="auto"></audio>
 
-<!-- ============ MUSIC PLAYER ============ -->
-<div class="player" id="player">
-  <button class="player-btn" id="playBtn" aria-label="Putar lagu">
-    <span class="disc"></span>
-    <span class="icon">
-      <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-      <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
-    </span>
-  </button>
-  <div class="player-info">
-    <div class="player-title" id="songTitle">Photograph</div>
-    <div class="player-artist" id="songArtist">Ed Sheeran</div>
-    <div class="player-bar"><span id="songProgress"></span></div>
-  </div>
-</div>
-<audio id="bgm" preload="auto" loop></audio>
+<main>
+  <section class="screen center active" id="start">
+    <h1>If Only I Had Realized Sooner</h1>
+    <p>Sebuah surat untuk seseorang yang pernah berarti</p>
+    <img class="hero" src="snoopy.png" alt="Snoopy memegang kamera">
+    <button class="pill" data-next>Mulai</button>
+  </section>
 
-<!-- ============ PAGE 1 ============ -->
-<section class="page page-one" id="pageOne">
-  <div class="scene">
-
-    <div class="deco petal" style="width:120px;height:110px; top:2%; left:-3%; transform:rotate(-18deg);"></div>
-    <div class="deco petal" style="width:90px;height:84px; top:22%; left:1%; transform:rotate(24deg); opacity:.8;"></div>
-    <div class="deco petal" style="width:70px;height:64px; bottom:6%; left:-2%; transform:rotate(-10deg); opacity:.7;"></div>
-    <div class="deco petal" style="width:150px;height:140px; bottom:-6%; right:-4%; transform:rotate(12deg);"></div>
-    <div class="deco petal" style="width:80px;height:74px; top:14%; right:6%; transform:rotate(-30deg); opacity:.75;"></div>
-    <div class="deco petal" style="width:60px;height:56px; top:40%; right:1%; transform:rotate(18deg); opacity:.6;"></div>
-
-    <div class="deco rose" style="width:150px;height:150px; top:-6%; right:-4%;"></div>
-    <div class="deco rose" style="width:110px;height:110px; bottom:-5%; left:-4%; filter:drop-shadow(0 12px 18px rgba(20,0,2,.5)) brightness(.85);"></div>
-
-    <div class="deco heart" style="top:10%; left:22%; transform:rotate(-16deg);"></div>
-    <div class="deco heart" style="top:26%; right:14%; width:52px;height:48px; transform:rotate(10deg);"></div>
-    <div class="deco heart" style="bottom:16%; left:8%; width:58px;height:54px; transform:rotate(-8deg);"></div>
-    <div class="deco heart" style="bottom:12%; right:24%; width:60px;height:56px; transform:rotate(14deg);"></div>
-    <div class="deco heart" style="top:52%; left:2%; width:40px;height:37px; transform:rotate(-22deg); opacity:.85;"></div>
-
-    <div class="stack">
-      <div class="postcard-back">
-        <div class="label">POSTCARD</div>
-        <div class="lines"><span></span><span></span><span></span></div>
-      </div>
-
-      <div class="stamp">
-        <svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <mask id="scallop">
-              <rect width="320" height="220" fill="white"/>
-              <circle cx="8" cy="0" r="8" fill="black"/>
-              <circle cx="8" cy="220" r="8" fill="black"/>
-              <circle cx="24" cy="0" r="8" fill="black"/>
-              <circle cx="24" cy="220" r="8" fill="black"/>
-              <circle cx="40" cy="0" r="8" fill="black"/>
-              <circle cx="40" cy="220" r="8" fill="black"/>
-              <circle cx="56" cy="0" r="8" fill="black"/>
-              <circle cx="56" cy="220" r="8" fill="black"/>
-              <circle cx="72" cy="0" r="8" fill="black"/>
-              <circle cx="72" cy="220" r="8" fill="black"/>
-              <circle cx="88" cy="0" r="8" fill="black"/>
-              <circle cx="88" cy="220" r="8" fill="black"/>
-              <circle cx="104" cy="0" r="8" fill="black"/>
-              <circle cx="104" cy="220" r="8" fill="black"/>
-              <circle cx="120" cy="0" r="8" fill="black"/>
-              <circle cx="120" cy="220" r="8" fill="black"/>
-              <circle cx="136" cy="0" r="8" fill="black"/>
-              <circle cx="136" cy="220" r="8" fill="black"/>
-              <circle cx="152" cy="0" r="8" fill="black"/>
-              <circle cx="152" cy="220" r="8" fill="black"/>
-              <circle cx="168" cy="0" r="8" fill="black"/>
-              <circle cx="168" cy="220" r="8" fill="black"/>
-              <circle cx="184" cy="0" r="8" fill="black"/>
-              <circle cx="184" cy="220" r="8" fill="black"/>
-              <circle cx="200" cy="0" r="8" fill="black"/>
-              <circle cx="200" cy="220" r="8" fill="black"/>
-              <circle cx="216" cy="0" r="8" fill="black"/>
-              <circle cx="216" cy="220" r="8" fill="black"/>
-              <circle cx="232" cy="0" r="8" fill="black"/>
-              <circle cx="232" cy="220" r="8" fill="black"/>
-              <circle cx="248" cy="0" r="8" fill="black"/>
-              <circle cx="248" cy="220" r="8" fill="black"/>
-              <circle cx="264" cy="0" r="8" fill="black"/>
-              <circle cx="264" cy="220" r="8" fill="black"/>
-              <circle cx="280" cy="0" r="8" fill="black"/>
-              <circle cx="280" cy="220" r="8" fill="black"/>
-              <circle cx="296" cy="0" r="8" fill="black"/>
-              <circle cx="296" cy="220" r="8" fill="black"/>
-              <circle cx="312" cy="0" r="8" fill="black"/>
-              <circle cx="312" cy="220" r="8" fill="black"/>
-              <circle cx="0" cy="8" r="8" fill="black"/>
-              <circle cx="320" cy="8" r="8" fill="black"/>
-              <circle cx="0" cy="24" r="8" fill="black"/>
-              <circle cx="320" cy="24" r="8" fill="black"/>
-              <circle cx="0" cy="40" r="8" fill="black"/>
-              <circle cx="320" cy="40" r="8" fill="black"/>
-              <circle cx="0" cy="56" r="8" fill="black"/>
-              <circle cx="320" cy="56" r="8" fill="black"/>
-              <circle cx="0" cy="72" r="8" fill="black"/>
-              <circle cx="320" cy="72" r="8" fill="black"/>
-              <circle cx="0" cy="88" r="8" fill="black"/>
-              <circle cx="320" cy="88" r="8" fill="black"/>
-              <circle cx="0" cy="104" r="8" fill="black"/>
-              <circle cx="320" cy="104" r="8" fill="black"/>
-              <circle cx="0" cy="120" r="8" fill="black"/>
-              <circle cx="320" cy="120" r="8" fill="black"/>
-              <circle cx="0" cy="136" r="8" fill="black"/>
-              <circle cx="320" cy="136" r="8" fill="black"/>
-              <circle cx="0" cy="152" r="8" fill="black"/>
-              <circle cx="320" cy="152" r="8" fill="black"/>
-              <circle cx="0" cy="168" r="8" fill="black"/>
-              <circle cx="320" cy="168" r="8" fill="black"/>
-              <circle cx="0" cy="184" r="8" fill="black"/>
-              <circle cx="320" cy="184" r="8" fill="black"/>
-              <circle cx="0" cy="200" r="8" fill="black"/>
-              <circle cx="320" cy="200" r="8" fill="black"/>
-            </mask>
-          </defs>
-          <rect width="320" height="220" fill="#efe8d8" mask="url(#scallop)"/>
-          <rect x="14" y="14" width="292" height="192" fill="none" stroke="#c9925f" stroke-width="1.5" mask="url(#scallop)"/>
-          <text x="160" y="120" text-anchor="middle" font-family="'Pinyon Script', cursive" font-size="30" fill="#b7473f" transform="rotate(-3 160 120)"></text>
-        </svg>
-      </div>
-
-      <div class="card-main" id="openCard" role="button" tabindex="0" aria-label="Buka ucapan">
-        <div class="seal-wrap">
-          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <radialGradient id="sealGrad" cx="35%" cy="30%" r="80%">
-                <stop offset="0%" stop-color="#cf2f3a"/>
-                <stop offset="55%" stop-color="#8c1019"/>
-                <stop offset="100%" stop-color="#4f070c"/>
-              </radialGradient>
-            </defs>
-            <path d="M91.2,50.0 L92.2,52.2 L92.4,54.5 L91.8,56.6 L90.7,58.7 L89.6,60.6 L88.6,62.6 L87.9,64.6 L87.2,66.6 L86.2,68.5 L84.8,70.1 L82.9,71.4 L80.8,72.4 L78.8,73.3 L77.2,74.5 L76.1,76.1 L75.5,78.3 L75.1,81.0 L74.5,83.7 L73.4,86.0 L71.7,87.5 L69.5,88.3 L67.1,88.3 L64.6,88.2 L62.4,88.1 L60.2,88.2 L58.2,88.7 L56.2,89.1 L54.1,89.3 L52.0,89.0 L50.0,88.4 L48.0,87.6 L46.1,87.0 L44.1,87.1 L42.0,87.7 L39.6,88.8 L37.0,89.9 L34.5,90.4 L32.2,89.9 L30.3,88.6 L28.9,86.5 L27.8,84.1 L26.8,81.9 L25.7,80.0 L24.3,78.5 L22.7,77.3 L21.1,76.0 L19.7,74.5 L18.6,72.8 L17.8,70.9 L17.0,69.1 L15.8,67.4 L14.2,65.9 L12.2,64.5 L10.0,63.0 L8.2,61.2 L7.2,59.1 L7.2,56.8 L8.1,54.4 L9.6,52.1 L11.2,50.0 L12.3,48.0 L12.8,46.1 L12.7,44.1 L12.5,42.0 L12.3,39.9 L12.6,37.8 L13.2,35.9 L14.1,34.0 L15.0,32.1 L15.5,30.1 L15.8,27.8 L16.1,25.4 L16.6,23.0 L17.7,20.9 L19.5,19.5 L22.0,18.9 L24.8,18.8 L27.4,19.0 L29.8,18.9 L31.7,18.2 L33.2,17.0 L34.5,15.3 L36.0,13.5 L37.6,12.0 L39.5,11.0 L41.6,10.4 L43.7,10.1 L45.8,9.7 L47.9,9.1 L50.0,8.4 L52.2,7.7 L54.5,7.5 L56.6,8.0 L58.6,9.5 L60.3,11.6 L61.8,13.8 L63.2,15.7 L64.8,16.9 L66.7,17.3 L68.9,17.2 L71.4,17.0 L73.9,17.1 L76.1,17.8 L77.8,19.1 L79.3,20.7 L80.5,22.5 L81.9,24.2 L83.3,25.8 L84.9,27.4 L86.2,29.1 L87.1,31.1 L87.3,33.4 L86.9,35.8 L86.1,38.3 L85.5,40.5 L85.4,42.5 L86.2,44.3 L87.7,46.0 L89.5,47.9Z" fill="url(#sealGrad)"/>
-            <circle cx="50" cy="50" r="29" fill="none" stroke="rgba(255,225,215,.35)" stroke-width="1.6"/>
-            <circle cx="50" cy="50" r="29" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="1" transform="translate(.8 .8)"/>
-            <path d="M50 66S34 56 34 45a8 8 0 0116-3 8 8 0 0116 3c0 11-16 21-16 21z" fill="rgba(255,225,215,.22)" stroke="rgba(255,235,225,.6)" stroke-width="1.4"/>
-          </svg>
-        </div>
-
-        <div class="corner-heart tl"><svg viewBox="0 0 32 30"><path d="M16 28S2 18 2 9a7 7 0 0113-3 7 7 0 0113 3c0 9-14 19-14 19z" fill="#a4152b"/></svg></div>
-        <div class="corner-heart tr"><svg viewBox="0 0 32 30"><path d="M16 28S2 18 2 9a7 7 0 0113-3 7 7 0 0113 3c0 9-14 19-14 19z" fill="#a4152b"/></svg></div>
-        <div class="corner-heart bl"><svg viewBox="0 0 32 30"><path d="M16 28S2 18 2 9a7 7 0 0113-3 7 7 0 0113 3c0 9-14 19-14 19z" fill="#a4152b"/></svg></div>
-
-        <div class="eyebrow">+1 KAK JIANNN</div>
-        <h1 class="headline">
-          <span class="script-main">Happy</span>
-          <span class="script-tail">Birthday</span>
-        </h1>
-        <div class="date">6 November</div>
-        <div class="card-open">✉ ketuk kertas untuk membuka ucapan</div>
-      </div>
-    </div>
-
-    <div class="hint" id="hint"><span class="note">♪</span><span>ketuk layar untuk memutar lagu</span></div>
-
-    <button class="page-jump" id="jumpDown" aria-label="Ke galeri foto">
-      <span>GALERI FOTO</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+  <section class="screen center">
+    <button class="envelope" id="envelope" aria-label="Buka amplop">
+      <svg viewBox="0 0 280 200"><rect width="280" height="200" rx="10" fill="#7182ad"/><path d="M4 194L112 92M276 194L168 92" stroke="#93a2c8" stroke-width="3" fill="none"/><path class="flap" d="M2 8Q0 0 10 0H270Q280 0 278 8L154 112Q140 122 126 112Z" fill="#8595be" stroke="#a3b0d2" stroke-width="2"/></svg>
+      <img class="seal" src="bunga.png" alt="">
     </button>
-  </div>
-</section>
+    <p>Ketuk amplop untuk melanjutkan</p>
+  </section>
 
-<!-- ============ PAGE 2 ============ -->
-<section class="page page-two" id="pageTwo">
-  <button class="page-back" id="jumpUp" aria-label="Kembali ke atas">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
-    KEMBALI
-  </button>
+  <section class="screen" id="letter">
+    <header>
+      <h1>If Only I Had Realized Sooner</h1>
+      <p>Sebuah surat untuk seseorang yang pernah berarti</p>
+<div class="player" id="player">
+  <div class="cover"><img src="bunga.png" alt=""><span class="eq"><i></i><i></i><i></i></span></div>
+  <div class="meta"><b>The Night We Met</b><span>Lord Huron</span></div>
+  <button id="likeBtn" aria-label="Sukai lagu" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20S3.5 14.8 3.5 8.9C3.5 6.2 5.6 4.5 8 4.5c1.7 0 3.2.9 4 2.3.8-1.4 2.3-2.3 4-2.3 2.4 0 4.5 1.7 4.5 4.4C20.5 14.8 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+  <button id="playBtn" aria-label="Putar lagu"><svg viewBox="0 0 24 24" fill="currentColor"><path class="i-play" d="M7 4l13 8-13 8z"/><path class="i-pause" d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg></button>
+  <button id="skipBtn" aria-label="Maju 10 detik"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 6l10 6-10 6zM12 6l10 6-10 6z"/></svg></button>
+  <div class="bar"><i id="progress"></i></div>
+</div>
+    </header>
+    <article>
+      <p>Teruntuk kamu, yang tak lagi bisa aku nantikan kehadirannya.</p>
+      <p>Terima kasih karena pernah menyimpan rasa untukku dalam waktu yang begitu lama. Terima kasih telah bertahan dengan segala ketulusanmu, bahkan ketika aku terlalu sibuk dengan duniaku sendiri hingga tak menyadari bahwa ada seseorang yang diam-diam begitu berarti. Sayangnya, aku baru memahami semuanya ketika waktu tak lagi memberiku kesempatan yang sama.</p>
+      <p>Belakangan ini, ada banyak hal yang sering terlintas dalam pikiranku. Tentang percakapan yang pernah kita lalui, kesempatan yang dahulu begitu saja kulewatkan, dan hal-hal sederhana yang ternyata menyimpan begitu banyak arti.</p>
+      <p>Sejujurnya, aku menyesal.</p>
+      <p>Bukan semata-mata karena semuanya tak berjalan seperti yang kuharapkan, melainkan karena aku baru menyadari betapa berharganya seseorang setelah kehadirannya tak lagi bisa kuanggap sebagai sesuatu yang pasti.</p>
+      <p>Terkadang, manusia memang begitu. Baru memahami arti kehilangan setelah sesuatu yang dimilikinya perlahan menjauh.</p>
+      <p>Aku pernah menjadi seseorang yang tanpa sadar melukai hati yang begitu tulus. Seseorang yang datang tanpa banyak syarat, menerima segala kekuranganku, bahkan tetap bertahan ketika mungkin orang lain sudah memilih pergi. Namun, justru kepadanya aku bersikap seolah-olah kehadirannya bukan sesuatu yang perlu dijaga.</p>
+      <p>Kata-kataku mungkin terlalu tajam, sikapku terlalu dingin, dan perhatianku terlalu sedikit. Aku terlalu sibuk mencari sesuatu yang bahkan belum tentu lebih berarti, sampai lupa menghargai seseorang yang sebenarnya sudah memberikan ketulusan.</p>
+      <p>Ironisnya, seseorang yang paling tulus sering kali tidak meminta banyak hal. Barangkali dia hanya ingin dihargai, didengarkan, dan diperlakukan dengan sedikit lebih baik. Namun, aku baru memahami itu ketika semuanya mulai berubah.</p>
+      <p>Dan ketika akhirnya dia memilih untuk pergi, barulah aku menyadari bahwa ada sesuatu yang tidak lagi sama.</p>
+      <p>Saat itulah aku mengerti, tidak semua orang yang datang akan memiliki ketulusan yang sama. Tidak semua orang bersedia bertahan dalam keadaan yang sama, dan tidak semua hati yang pernah terluka akan selalu menyediakan ruang untuk kembali.</p>
+      <p>Aku tidak tahu apakah tulisan ini mampu mewakili semua hal yang selama ini ingin kusampaikan. Mungkin ada beberapa kata yang memang sudah terlambat untuk diucapkan. Namun, setidaknya kali ini aku ingin jujur pada diriku sendiri.</p>
+      <p>Terima kasih telah menjadi bagian dari cerita yang pernah begitu berarti. Terima kasih untuk setiap perhatian, pengertian, dan hal-hal sederhana yang mungkin dahulu tidak cukup aku hargai.</p>
+      <p>Maaf karena aku tidak cukup pandai menjaga kesempatan yang pernah diberikan. Maaf untuk segala perkataan dan sikap yang mungkin meninggalkan luka. Seandainya waktu bisa diputar kembali, mungkin ada banyak hal yang ingin kulakukan dengan cara berbeda.</p>
+      <p>Namun, waktu tidak pernah berjalan mundur. Dan aku harus menerima bahwa tidak semua hal yang disesali bisa diperbaiki.</p>
+    </article>
+    <button class="pill" data-next>Lanjutkan</button>
+  </section>
 
-  <div class="gallery-head">
-    <div class="gallery-eyebrow"></div>
-    <h2 class="gallery-title">Galeri</h2>
-    <p class="gallery-sub"></p>
-  </div>
+  <section class="screen center slide">
+    <p class="line">Pada akhirnya, aku hanya berharap kehidupan mempertemukanmu dengan seseorang yang mampu memahami bahasamu, seseorang yang tidak membuatmu merasa harus menjelaskan isi hatimu berulang kali, dan seseorang yang mampu menghargai ketulusanmu sebagaimana mestinya.</p>
+    <button class="link" data-next>Lanjutkan</button>
+  </section>
+  <section class="screen center slide">
+    <p class="line">Jika dahulu aku pernah menjadi alasan di balik kesedihanmu, semoga suatu hari nanti kamu menemukan jauh lebih banyak alasan untuk bahagia.</p>
+    <button class="link" data-next>Lanjutkan</button>
+  </section>
+  <section class="screen center slide">
+    <p class="line">Sebab pada akhirnya, ada beberapa orang yang tidak ditakdirkan untuk menetap, tetapi kehadirannya cukup untuk mengajarkan betapa pentingnya menghargai seseorang sebelum semuanya terlambat.</p>
+    <button class="link" data-next>Lanjutkan</button>
+  </section>
+  <section class="screen center slide" lang="en">
+    <p class="line">And perhaps, my greatest regret is not losing you, but realizing your worth when I no longer had the chance to show it.</p>
+    <button class="link" data-next>Lanjutkan</button>
+  </section>
 
-  <div class="polaroid-grid" id="polaroidGrid"></div>
+  <section class="screen center">
+    <p class="line">Terima kasih.</p>
+    <button class="link" data-go="start">Kembali ke awal</button>
+    <button class="link" id="openGallery">Lihat galeri</button>
+  </section>
 
-  <div class="gallery-foot">
-    <button id="jumpUp2">↑ KEMBALI KE KARTU</button>
-    <div style="margin-top:12px"><button id="toLetter">BUKA UCAPAN ✉</button></div>
-    <p></p>
-  </div>
-</section>
-
-<!-- ============ PAGE 3 — UCAPAN ============ -->
-<section class="page page-three" id="pageThree" aria-hidden="true">
-  <button class="page-back" id="jumpUp3" aria-label="Kembali ke kartu">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
-    KEMBALI
-  </button>
-
-  <div class="deco petal" style="width:120px;height:110px; top:3%; left:-3%; transform:rotate(-18deg);"></div>
-  <div class="deco petal" style="width:140px;height:130px; bottom:-4%; right:-4%; transform:rotate(12deg);"></div>
-  <div class="deco rose" style="width:130px;height:130px; top:-5%; right:-4%;"></div>
-  <div class="deco heart" style="top:16%; left:6%; transform:rotate(-16deg);"></div>
-  <div class="deco heart" style="bottom:14%; left:8%; width:56px;height:52px; transform:rotate(-8deg);"></div>
-  <div class="deco heart" style="top:60%; right:5%; width:48px;height:44px; transform:rotate(12deg);"></div>
-
-  <!-- ✏️ TULIS UCAPANMU DI BAGIAN INI -->
-  <div class="letter">
-    <div class="letter-seal">♥</div>
-
-    <div class="letter-eyebrow rv">UNTUKMU</div>
-    <h2 class="letter-title rv">for you,</h2>
-
-    <div class="letter-body">
-      <p>Happy Birthday, Kak Jiann</p>
-      <p>Selamat bertambah usia. Semoga di umur yang baru ini, 
-        kamu selalu diberikan kesehatan, kebahagiaan, dan kemudahan dalam setiap langkah</p>
-      <p>Semoga kamu selalu dipertemukan dengan seseorang yang dapat berbicara bahasamu,
-        sehingga kamu tidak perlu menghabiskan waktu seumur hidup hanya untuk menerjemahkan jiwa mu.
-        Seseorang yang mampu memahami tanpa harus selalu dijelaskan, mendengarkan tanpa menghakimi, dan menerima kamu apa adanya.</p>
-       <p>Aku mungkin nggak punya banyak kata untuk disampaikan,
-        tapi aku benar-benar berharap hal-hal baik selalu datang ke kehidupan kamu.
-        Terima kasih sudah menjadi seseorang yang memberikan kesan dan arti tersendiri walaupun pada akhirnya
-        hanyalah sebuah cerita, terima kasih karena telah membuatku tersenyum, terima kasih kerena begitu pengertian
-        terima kasih telah menjadi pendukung terbesarku</p>
-        <p>terlepas dari itu semua tetaplah bahagia tetap jadi pribadi yang baik, jangan kehilangan semangat, 
-        dan semoga tahun ini membawa banyak cerita indah I'm always proud of you</p>
-        <p>Once again, happy birthday, Kak Jian</p>
+  <section class="screen" id="gallery">
+    <div class="gal-head">
+      <img src="bunga.png" alt="">
+      <div><span>sepotong</span><h2>Galeri</h2><span>kenangan</span></div>
+      <img src="bunga.png" alt="">
     </div>
-
-    <div class="letter-sign rv">
-      <small></small>
-      <span></span>
-    </div>
-  </div>
-  <!-- ✏️ SELESAI -->
-
-  <div class="letter-nav">
-    <button class="ghost-btn" id="toCard">↑ KE KARTU</button>
-    <button class="ghost-btn" id="toGallery">GALERI FOTO</button>
-  </div>
-</section>
-
-<div class="fade" id="fade"></div>
-
-<!-- External JS -->
+    <div class="grid" id="grid"></div>
+    <button class="pill" data-go="start">Kembali ke awal</button>
+  </section>
+</main>
+<canvas id="bloom" aria-hidden="true"></canvas>
+<canvas id="pixel" aria-label="Buket bunga piksel, ketuk untuk melewati"></canvas>
 <script src="script.js"></script>
 </body>
 </html>
